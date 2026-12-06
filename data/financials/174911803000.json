@@ -1,0 +1,101 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "174911803000",
+ "afm": "802356155",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 9644.72,
+   "page": 4,
+   "bbox": [
+    435.12,
+    669.99,
+    462.93,
+    677.82
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "ΣΥΝΟΛΟ ΕΝΕΡΓΗΤΙΚΟΥ",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 8030.06,
+   "page": 5,
+   "bbox": [
+    439.8,
+    341.79,
+    467.61,
+    349.62
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 22207.55,
+   "page": 6,
+   "bbox": [
+    427.68,
+    143.55,
+    459.37,
+    151.38
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 4537.84,
+   "page": 6,
+   "bbox": [
+    431.52,
+    457.71,
+    459.31,
+    465.54
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 4373.95,
+   "page": 6,
+   "bbox": [
+    431.52,
+    575.55,
+    459.31,
+    583.38
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 4373.95,
+   "page": 6,
+   "bbox": [
+    431.52,
+    654.27,
+    459.31,
+    662.1
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "ΑΠΟΤΕΛΕΣΜΑ ΠΕΡΙΟΔΟΥ ΜΕΤΑ ΑΠΟ ΦΟΡΟΥΣ",
+   "source": "extracted"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "ebitda: not derived, missing depreciation"
+ ],
+ "source_element_id": "6227025",
+ "source_registered": "2026-10-05"
+}
