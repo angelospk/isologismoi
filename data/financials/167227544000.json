@@ -1,0 +1,73 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "167227544000",
+ "afm": "801967510",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "turnover": {
+   "value": 68200.64,
+   "page": 2,
+   "bbox": [
+    331.92,
+    412.53,
+    382.32,
+    424.21
+   ],
+   "page_width": 595.0,
+   "page_height": 842.0,
+   "label_matched": "Κύκλος εργασιών (καθαρός) € €",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": -24840.93,
+   "page": 3,
+   "bbox": [
+    331.92,
+    197.0,
+    386.88,
+    208.68
+   ],
+   "page_width": 595.0,
+   "page_height": 842.0,
+   "label_matched": "Αποτέλεσμα προ φόρων € €",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": -24840.93,
+   "page": 3,
+   "bbox": [
+    331.92,
+    274.76,
+    386.88,
+    286.44
+   ],
+   "page_width": 595.0,
+   "page_height": 842.0,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους € €",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 14725.11,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [
+  "total_assets",
+  "equity"
+ ],
+ "notes": [
+  "short_term_liabilities: 1 amounts for 2 year columns",
+  "total_assets 710347.8 != equity+total_liabilities 662404.71"
+ ],
+ "source_element_id": "6137260",
+ "source_registered": "2026-08-07"
+}

@@ -1,0 +1,15 @@
+{
+ "status": "unparseable",
+ "reason": "multi_column_layout",
+ "figures": {},
+ "ar_gemi": "152811329000",
+ "afm": null,
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "notes": [
+  "header repeats the same two years twice"
+ ],
+ "source_element_id": "6364728",
+ "source_registered": "2026-12-03"
+}
