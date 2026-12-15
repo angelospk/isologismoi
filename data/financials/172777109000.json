@@ -1,0 +1,104 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "172777109000",
+ "afm": "802239774",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 33115.79,
+   "page": 7,
+   "bbox": [
+    403.39,
+    526.12,
+    449.47,
+    537.64
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": -2001.62,
+   "page": 7,
+   "bbox": [
+    405.31,
+    660.91,
+    449.47,
+    672.43
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 25798.01,
+   "page": 8,
+   "bbox": [
+    252.53,
+    153.11,
+    298.61,
+    164.63
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": -2001.62,
+   "page": 8,
+   "bbox": [
+    254.45,
+    193.55,
+    298.61,
+    205.07
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": -2001.62,
+   "page": 8,
+   "bbox": [
+    254.45,
+    206.99,
+    298.61,
+    218.51
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": -2001.62,
+   "page": 8,
+   "bbox": [
+    254.45,
+    233.9,
+    298.61,
+    245.42
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "turnover: no year header seen before this row",
+  "turnover: no year header seen before this row",
+  "depreciation: 6 amounts for 2 year columns",
+  "ebitda: not derived, missing interest"
+ ],
+ "source_element_id": "6302989",
+ "source_registered": "2026-10-31"
+}
