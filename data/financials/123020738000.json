@@ -1,0 +1,68 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "123020738000",
+ "afm": "094160880",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "ebit": {
+   "value": 2221073.6,
+   "page": 11,
+   "bbox": [
+    426.07,
+    513.05,
+    473.62,
+    520.99
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 2176519.89,
+   "page": 43,
+   "bbox": [
+    373.24,
+    330.81,
+    405.22,
+    336.16
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 1696157.03,
+   "page": 43,
+   "bbox": [
+    373.24,
+    352.18,
+    405.22,
+    357.53
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "turnover",
+  "total_assets",
+  "equity"
+ ],
+ "notes": [
+  "turnover: 9 amounts for 2 year columns",
+  "depreciation: 9 amounts for 2 year columns",
+  "depreciation: 9 amounts for 2 year columns",
+  "depreciation: 4 amounts for 2 year columns",
+  "total_assets 17004374.67 != equity+total_liabilities 16665316.129999999",
+  "ebitda: not derived, missing interest,depreciation"
+ ],
+ "source_element_id": "6157968",
+ "source_registered": "2026-09-01"
+}
