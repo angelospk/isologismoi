@@ -1,0 +1,88 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122884941000",
+ "afm": "094394659",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "ebit": {
+   "value": 2657162.0,
+   "page": 21,
+   "bbox": [
+    324.91,
+    336.51,
+    369.07,
+    347.55
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 438584.0,
+   "page": 21,
+   "bbox": [
+    333.19,
+    392.79,
+    369.07,
+    403.83
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 327784.0,
+   "page": 21,
+   "bbox": [
+    333.19,
+    455.31,
+    369.07,
+    466.35
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 21353.0,
+   "page": 43,
+   "bbox": [
+    347.69,
+    619.46,
+    380.12,
+    628.45
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "total_assets",
+  "equity"
+ ],
+ "notes": [
+  "total_assets: no year header seen before this row",
+  "long_term_liabilities: no year header seen before this row",
+  "short_term_liabilities: no year header seen before this row",
+  "total_equity_and_liabilities: no year header seen before this row",
+  "turnover: no year header seen before this row",
+  "pre_tax_profit: no year header seen before this row",
+  "depreciation: no year header seen before this row",
+  "equity: no year header seen before this row",
+  "turnover: 3 amounts for 2 year columns",
+  "depreciation: 6 amounts for 2 year columns",
+  "depreciation: 6 amounts for 2 year columns",
+  "total_assets 110584151.0 != equity+liabilities 23829253.0",
+  "ebitda: not derived, interest/depreciation not shown as expenses"
+ ],
+ "source_element_id": "6129040",
+ "source_registered": "2026-07-31"
+}
