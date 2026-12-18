@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122790445000",
+ "afm": "998997180",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 2132517.67,
+   "page": 2,
+   "bbox": [
+    385.2,
+    762.69,
+    443.28,
+    773.73
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 908612.51,
+   "page": 3,
+   "bbox": [
+    393.6,
+    178.05,
+    443.28,
+    189.09
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 328723.89,
+   "page": 3,
+   "bbox": [
+    377.76,
+    548.13,
+    427.44,
+    559.17
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 82619.52,
+   "page": 3,
+   "bbox": [
+    383.28,
+    676.77,
+    427.44,
+    687.81
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 44322.51,
+   "page": 3,
+   "bbox": [
+    383.28,
+    709.17,
+    427.44,
+    720.21
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 35850.86,
+   "page": 3,
+   "bbox": [
+    383.28,
+    741.57,
+    427.44,
+    752.61
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 196246.16,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6184321",
+ "source_registered": "2026-09-16"
+}
