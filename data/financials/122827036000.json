@@ -1,0 +1,70 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122827036000",
+ "afm": "094242523",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 974063.63,
+   "page": 2,
+   "bbox": [
+    314.16,
+    288.38,
+    365.96,
+    297.38
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 499584.24,
+   "page": 3,
+   "bbox": [
+    397.2,
+    152.38,
+    447.78,
+    162.38
+   ],
+   "page_width": 595.2,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 40751.01,
+   "page": 3,
+   "bbox": [
+    402.72,
+    307.66,
+    447.48,
+    317.66
+   ],
+   "page_width": 595.2,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα πρό φόρων",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 95045.37,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [
+  "net_profit",
+  "equity"
+ ],
+ "notes": [],
+ "source_element_id": "6194212",
+ "source_registered": "2026-09-21"
+}
