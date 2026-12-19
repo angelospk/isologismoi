@@ -1,0 +1,35 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122788158000",
+ "afm": "094179394",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "equity": {
+   "value": 317.26,
+   "page": 20,
+   "bbox": [
+    333.43,
+    742.27,
+    358.5,
+    751.27
+   ],
+   "page_width": 594.96,
+   "page_height": 840.96,
+   "label_matched": "Ίδια κεφάλαια",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "turnover",
+  "net_profit",
+  "total_assets"
+ ],
+ "notes": [
+  "ebitda: not derived, missing pre_tax_profit,interest,depreciation"
+ ],
+ "source_element_id": "6263398",
+ "source_registered": "2026-10-21"
+}

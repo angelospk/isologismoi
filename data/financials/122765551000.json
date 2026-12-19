@@ -1,0 +1,55 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122765551000",
+ "afm": null,
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 4003773.03,
+   "page": 14,
+   "bbox": [
+    275.64,
+    376.01,
+    334.16,
+    387.05
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 1697072.01,
+   "page": 15,
+   "bbox": [
+    275.64,
+    373.13,
+    334.16,
+    384.17
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "net_profit",
+  "equity"
+ ],
+ "notes": [
+  "total_assets: no year header seen before this row",
+  "interest: 4 amounts for 2 year columns",
+  "pre_tax_profit: 4 amounts for 2 year columns",
+  "net_profit: 4 amounts for 2 year columns",
+  "turnover: 4 amounts for 2 year columns",
+  "ebit: 4 amounts for 2 year columns",
+  "pre_tax_profit: 4 amounts for 2 year columns",
+  "ebitda: not derived, missing pre_tax_profit,interest,depreciation"
+ ],
+ "source_element_id": "6178645",
+ "source_registered": "2026-09-14"
+}
