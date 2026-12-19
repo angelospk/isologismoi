@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122645845000",
+ "afm": "094314720",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 330824.03,
+   "page": 2,
+   "bbox": [
+    374.16,
+    772.05,
+    423.84,
+    783.09
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 234686.27,
+   "page": 3,
+   "bbox": [
+    374.16,
+    230.85,
+    423.84,
+    241.89
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 195701.16,
+   "page": 4,
+   "bbox": [
+    350.4,
+    140.61,
+    400.08,
+    151.65
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 36219.23,
+   "page": 4,
+   "bbox": [
+    355.92,
+    269.01,
+    400.08,
+    280.05
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 32029.73,
+   "page": 4,
+   "bbox": [
+    355.92,
+    301.41,
+    400.08,
+    312.45
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 24764.09,
+   "page": 4,
+   "bbox": [
+    355.92,
+    333.81,
+    400.08,
+    344.85
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 47517.28,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6184047",
+ "source_registered": "2026-09-16"
+}
