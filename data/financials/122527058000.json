@@ -1,0 +1,111 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122527058000",
+ "afm": "094179751",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 13693895.51,
+   "page": 4,
+   "bbox": [
+    340.68,
+    169.28,
+    405.21,
+    180.32
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 4135231.9,
+   "page": 4,
+   "bbox": [
+    346.2,
+    396.56,
+    405.19,
+    407.6
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 5844907.04,
+   "page": 5,
+   "bbox": [
+    346.2,
+    157.52,
+    405.19,
+    168.56
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 1521107.34,
+   "page": 5,
+   "bbox": [
+    346.2,
+    278.48,
+    405.19,
+    289.52
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 1064084.67,
+   "page": 5,
+   "bbox": [
+    346.2,
+    327.2,
+    405.19,
+    338.24
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 825719.32,
+   "page": 5,
+   "bbox": [
+    354.72,
+    363.32,
+    405.11,
+    374.36
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 2274211.47,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "long_term_liabilities: 1 amounts for 2 year columns"
+ ],
+ "source_element_id": "6196355",
+ "source_registered": "2026-09-21"
+}
