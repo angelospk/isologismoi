@@ -1,0 +1,15 @@
+{
+ "status": "unparseable",
+ "reason": "multi_column_layout",
+ "figures": {},
+ "ar_gemi": "122533541000",
+ "afm": "801079752",
+ "fiscal_year": 2026,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "notes": [
+  "header repeats the same two years twice"
+ ],
+ "source_element_id": "6180641",
+ "source_registered": "2026-09-14"
+}
