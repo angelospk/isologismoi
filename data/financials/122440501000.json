@@ -1,0 +1,36 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122440501000",
+ "afm": "094399329",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "turnover": {
+   "value": 11541946.23,
+   "page": 22,
+   "bbox": [
+    386.11,
+    119.11,
+    449.93,
+    129.07
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "net_profit",
+  "total_assets",
+  "equity"
+ ],
+ "notes": [
+  "total_assets 43738803.07 != equity+total_liabilities 43511263.230000004",
+  "ebitda: not derived, missing pre_tax_profit"
+ ],
+ "source_element_id": "6238930",
+ "source_registered": "2026-10-12"
+}

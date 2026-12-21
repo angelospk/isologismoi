@@ -1,0 +1,104 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122438120000",
+ "afm": "800403940",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 19255448.68,
+   "page": 5,
+   "bbox": [
+    235.8,
+    191.09,
+    298.19,
+    201.84
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 18257179.68,
+   "page": 5,
+   "bbox": [
+    235.8,
+    216.53,
+    298.19,
+    227.28
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Ίδια Κεφάλαια",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 5862448.35,
+   "page": 13,
+   "bbox": [
+    334.8,
+    214.13,
+    391.71,
+    224.88
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 2051192.41,
+   "page": 13,
+   "bbox": [
+    334.32,
+    333.17,
+    391.63,
+    343.92
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 2170892.81,
+   "page": 13,
+   "bbox": [
+    334.32,
+    372.89,
+    391.63,
+    383.64
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 1691267.78,
+   "page": 13,
+   "bbox": [
+    334.28,
+    399.77,
+    391.77,
+    410.52
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "depreciation: 6 amounts for 2 year columns",
+  "depreciation: 6 amounts for 2 year columns",
+  "depreciation: 3 amounts for 2 year columns",
+  "ebitda: not derived, missing depreciation"
+ ],
+ "source_element_id": "6269589",
+ "source_registered": "2026-10-23"
+}
