@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122353245000",
+ "afm": "999458168",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 2803485.64,
+   "page": 3,
+   "bbox": [
+    352.08,
+    87.57,
+    410.16,
+    98.61
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 1386424.92,
+   "page": 3,
+   "bbox": [
+    352.08,
+    268.77,
+    410.16,
+    279.81
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 939715.39,
+   "page": 4,
+   "bbox": [
+    354.24,
+    102.69,
+    403.92,
+    113.73
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 290186.84,
+   "page": 4,
+   "bbox": [
+    354.24,
+    249.09,
+    403.92,
+    260.13
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 250287.94,
+   "page": 4,
+   "bbox": [
+    354.24,
+    281.97,
+    403.92,
+    293.01
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 194828.31,
+   "page": 4,
+   "bbox": [
+    354.24,
+    314.85,
+    403.92,
+    325.89
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 404444.59,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6184061",
+ "source_registered": "2026-09-16"
+}
