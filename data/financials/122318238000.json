@@ -1,0 +1,38 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122318238000",
+ "afm": "094192841",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "pre_tax_profit": {
+   "value": 42744.62,
+   "page": 11,
+   "bbox": [
+    423.24,
+    498.91,
+    454.75,
+    505.86
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "turnover",
+  "net_profit",
+  "total_assets",
+  "equity"
+ ],
+ "notes": [
+  "turnover: 9 amounts for 2 year columns",
+  "total_assets 1776031.8 != equity+total_liabilities 1477162.08",
+  "ebitda: not derived, missing interest,depreciation"
+ ],
+ "source_element_id": "6160484",
+ "source_registered": "2026-09-03"
+}

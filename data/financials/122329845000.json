@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122329845000",
+ "afm": "097687498",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 1050475.08,
+   "page": 2,
+   "bbox": [
+    369.6,
+    734.61,
+    427.68,
+    745.65
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 1020481.34,
+   "page": 3,
+   "bbox": [
+    369.6,
+    154.05,
+    427.68,
+    165.09
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 141437.0,
+   "page": 3,
+   "bbox": [
+    361.2,
+    523.17,
+    410.88,
+    534.21
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 15267.28,
+   "page": 3,
+   "bbox": [
+    366.72,
+    636.45,
+    410.88,
+    647.49
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 17809.85,
+   "page": 3,
+   "bbox": [
+    366.72,
+    685.17,
+    410.88,
+    696.21
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 13684.43,
+   "page": 3,
+   "bbox": [
+    366.72,
+    717.81,
+    410.88,
+    728.85
+   ],
+   "page_width": 595,
+   "page_height": 842,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 68984.74,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6184242",
+ "source_registered": "2026-09-16"
+}
