@@ -1,0 +1,103 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122238124000",
+ "afm": "094234688",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 6444823.37,
+   "page": 2,
+   "bbox": [
+    332.03,
+    737.24,
+    373.25,
+    744.94
+   ],
+   "page_width": 595.35,
+   "page_height": 841.95,
+   "label_matched": "Σύνολο ενεργητικού € €",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 3977539.52,
+   "page": 3,
+   "bbox": [
+    332.03,
+    316.05,
+    373.25,
+    323.75
+   ],
+   "page_width": 595.35,
+   "page_height": 841.95,
+   "label_matched": "Σύνολο καθαρής θέσης € €",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 1993843.88,
+   "page": 4,
+   "bbox": [
+    354.08,
+    97.92,
+    397.94,
+    106.17
+   ],
+   "page_width": 595.35,
+   "page_height": 841.95,
+   "label_matched": "Κύκλος Εργασιών ( καθαρός ) € €",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 526985.22,
+   "page": 4,
+   "bbox": [
+    333.59,
+    373.2,
+    371.37,
+    381.45
+   ],
+   "page_width": 595.35,
+   "page_height": 841.95,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων € €",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 456489.45,
+   "page": 4,
+   "bbox": [
+    333.59,
+    442.02,
+    371.37,
+    450.27
+   ],
+   "page_width": 595.35,
+   "page_height": 841.95,
+   "label_matched": "Αποτελέσματα προ φόρων € €",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 356061.77,
+   "page": 4,
+   "bbox": [
+    333.59,
+    497.07,
+    371.37,
+    505.32
+   ],
+   "page_width": 595.35,
+   "page_height": 841.95,
+   "label_matched": "Αποτελέσματα περιόδου μετά από φόρους € €",
+   "source": "extracted"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "depreciation: 7 amounts for 2 year columns",
+  "depreciation: 8 amounts for 2 year columns",
+  "ebitda: not derived, missing depreciation"
+ ],
+ "source_element_id": "6211875",
+ "source_registered": "2026-09-29"
+}

@@ -1,0 +1,15 @@
+{
+ "status": "unparseable",
+ "reason": "no_recognised_line_items",
+ "figures": {},
+ "ar_gemi": "122278133000",
+ "afm": null,
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "notes": [
+  "ebitda: not derived, missing pre_tax_profit,interest,depreciation"
+ ],
+ "source_element_id": "6253668",
+ "source_registered": "2026-10-16"
+}
