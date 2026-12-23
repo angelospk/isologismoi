@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "122220250000",
+ "afm": "094197375",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 9083159.64,
+   "page": 3,
+   "bbox": [
+    416.35,
+    370.63,
+    465.52,
+    379.75
+   ],
+   "page_width": 595.2,
+   "page_height": 841.68,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 4438783.18,
+   "page": 3,
+   "bbox": [
+    416.35,
+    684.12,
+    465.52,
+    693.24
+   ],
+   "page_width": 595.2,
+   "page_height": 841.68,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 4881508.27,
+   "page": 5,
+   "bbox": [
+    408.07,
+    197.18,
+    461.24,
+    207.14
+   ],
+   "page_width": 595.2,
+   "page_height": 841.68,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 1003660.12,
+   "page": 5,
+   "bbox": [
+    408.07,
+    589.63,
+    461.24,
+    599.59
+   ],
+   "page_width": 595.2,
+   "page_height": 841.68,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων :",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 876792.02,
+   "page": 5,
+   "bbox": [
+    415.75,
+    641.95,
+    461.24,
+    651.91
+   ],
+   "page_width": 595.2,
+   "page_height": 841.68,
+   "label_matched": "Αποτέλεσμα προ φόρων :",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 650195.68,
+   "page": 5,
+   "bbox": [
+    415.75,
+    681.21,
+    461.24,
+    691.17
+   ],
+   "page_width": 595.2,
+   "page_height": 841.68,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους :",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 1694750.01,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6251454",
+ "source_registered": "2026-10-16"
+}
