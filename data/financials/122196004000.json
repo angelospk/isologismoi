@@ -1,0 +1,21 @@
+{
+ "status": "unparseable",
+ "reason": "no_recognised_line_items",
+ "figures": {},
+ "ar_gemi": "122196004000",
+ "afm": "094255440",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "notes": [
+  "equity: 1 amounts for 2 year columns",
+  "short_term_liabilities: 1 amounts for 2 year columns",
+  "turnover: 1 amounts for 2 year columns",
+  "depreciation: 1 amounts for 2 year columns",
+  "interest: 1 amounts for 2 year columns",
+  "net_profit: 1 amounts for 2 year columns",
+  "ebitda: not derived, missing pre_tax_profit,interest,depreciation"
+ ],
+ "source_element_id": "6007628",
+ "source_registered": "2026-03-29"
+}
