@@ -102,3 +102,13 @@ def test_a_four_digit_amount_is_not_mistaken_for_a_year():
     assert parse_money("2024") == 2024.0
     assert is_money("1.234")
     assert not is_money("Πάγια")
+
+
+def test_english_thousands_are_not_read_as_decimals():
+    """English "1,234" is a thousand; Greek amounts carry at most two decimals."""
+    from wayfinder_extract.text import is_money, parse_money
+
+    for token in ("1,234", "12,345", "123,456"):
+        assert not is_money(token), token
+    assert is_money("12,34") and parse_money("12,34") == pytest.approx(12.34)
+    assert is_money("1.234,56") and parse_money("1.234,56") == pytest.approx(1234.56)

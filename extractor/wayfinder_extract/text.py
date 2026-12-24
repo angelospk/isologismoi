@@ -4,7 +4,9 @@ import unicodedata
 
 _COMBINING = dict.fromkeys(range(0x300, 0x370))
 
-_MONEY = re.compile(r"^\(?-?\d{1,3}(?:\.\d{3})*(?:,\d+)?\)?-?$|^\(?-?\d+(?:,\d+)?\)?-?$")
+# Greek amounts have at most two decimal places: "1,234" is an English
+# thousands separator, not €1.234 (and never a Greek amount).
+_MONEY = re.compile(r"^\(?-?\d{1,3}(?:\.\d{3})*(?:,\d{1,2})?\)?-?$|^\(?-?\d+(?:,\d{1,2})?\)?-?$")
 
 
 def normalize(s: str) -> str:
