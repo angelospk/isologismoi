@@ -1,0 +1,39 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "122021801000",
+ "afm": null,
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "ebit": {
+   "value": 4564555.0,
+   "page": 147,
+   "bbox": [
+    377.71,
+    290.92,
+    417.67,
+    300.88
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "turnover",
+  "net_profit",
+  "total_assets",
+  "equity"
+ ],
+ "notes": [
+  "depreciation: no year header seen before this row",
+  "turnover: 3 amounts for 2 year columns",
+  "total_assets 33392269.0 != equity+total_liabilities 33070593.0",
+  "ebitda: not derived, missing pre_tax_profit"
+ ],
+ "source_element_id": "6231543",
+ "source_registered": "2026-10-07"
+}
