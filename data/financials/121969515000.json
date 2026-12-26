@@ -1,0 +1,105 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "121969515000",
+ "afm": null,
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 1097320.53,
+   "page": 4,
+   "bbox": [
+    401.59,
+    699.81,
+    454.21,
+    709.77
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 996238.5,
+   "page": 5,
+   "bbox": [
+    406.63,
+    317.68,
+    451.69,
+    327.64
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 838619.97,
+   "page": 6,
+   "bbox": [
+    409.27,
+    147.13,
+    454.33,
+    157.09
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 55999.9,
+   "page": 6,
+   "bbox": [
+    414.31,
+    270.04,
+    454.33,
+    280.0
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 50788.11,
+   "page": 6,
+   "bbox": [
+    414.31,
+    317.08,
+    454.33,
+    327.04
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 38815.77,
+   "page": 6,
+   "bbox": [
+    414.31,
+    352.72,
+    454.33,
+    362.68
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "depreciation: 4 amounts for 2 year columns",
+  "depreciation: 4 amounts for 2 year columns",
+  "depreciation: 1 amounts for 2 year columns",
+  "depreciation: 1 amounts for 2 year columns",
+  "ebitda: not derived, missing interest"
+ ],
+ "source_element_id": "6196226",
+ "source_registered": "2026-09-21"
+}

@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "121977050000",
+ "afm": "094137876",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 2350334.83,
+   "page": 2,
+   "bbox": [
+    388.27,
+    491.34,
+    441.02,
+    501.3
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 1810450.58,
+   "page": 2,
+   "bbox": [
+    388.27,
+    666.09,
+    441.02,
+    676.05
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 1452635.6,
+   "page": 4,
+   "bbox": [
+    348.55,
+    114.24,
+    406.51,
+    125.28
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 280663.01,
+   "page": 4,
+   "bbox": [
+    352.63,
+    309.15,
+    402.31,
+    320.19
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 261421.55,
+   "page": 4,
+   "bbox": [
+    352.63,
+    350.91,
+    402.31,
+    361.95
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 201684.03,
+   "page": 4,
+   "bbox": [
+    352.63,
+    378.75,
+    402.31,
+    389.79
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 420490.61,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6181372",
+ "source_registered": "2026-09-15"
+}
