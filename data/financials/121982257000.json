@@ -1,0 +1,114 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "121982257000",
+ "afm": "800478384",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "net_profit": {
+   "value": 185314.68,
+   "page": 4,
+   "bbox": [
+    385.75,
+    471.28,
+    428.96,
+    480.76
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 201579.24,
+   "page": 4,
+   "bbox": [
+    385.51,
+    505.48,
+    428.95,
+    514.96
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 7235749.56,
+   "page": 4,
+   "bbox": [
+    378.55,
+    590.92,
+    428.96,
+    600.4
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "total_assets": {
+   "value": 4883965.14,
+   "page": 12,
+   "bbox": [
+    388.03,
+    514.96,
+    438.79,
+    524.44
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 1970944.75,
+   "page": 12,
+   "bbox": [
+    388.03,
+    685.51,
+    438.79,
+    694.99
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 241314.71,
+   "page": 14,
+   "bbox": [
+    395.35,
+    263.87,
+    438.79,
+    273.35
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 302543.04,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "long_term_liabilities: 3 amounts for 2 year columns",
+  "short_term_liabilities: 3 amounts for 2 year columns",
+  "long_term_liabilities: 3 amounts for 2 year columns",
+  "short_term_liabilities: 3 amounts for 2 year columns"
+ ],
+ "source_element_id": "6290504",
+ "source_registered": "2026-10-30"
+}
