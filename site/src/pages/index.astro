@@ -1,34 +1,59 @@
 ---
 import Base from "../layouts/Base.astro";
+import type { Figure } from "../lib/api";
+import { statementTable } from "../lib/statement";
+// The company the README uses as its API example, from the published dataset.
+import example from "../../../data/financials/026496140000.json";
+const figures = example.figures as Record<string, Figure>;
+const hasExample = Object.keys(figures).length > 0;
 ---
 <Base
   title="isologismoi — δημόσια στοιχεία ελληνικών επιχειρήσεων"
   description="Αναζήτηση εταιρειών στο Γ.Ε.ΜΗ. με επίσημα ανοιχτά δεδομένα. Δωρεάν, χωρίς λογαριασμό."
 >
-  <h1>Ψάξε μια ελληνική εταιρεία</h1>
-  <p class="hint">Με επωνυμία, ΑΦΜ ή αριθμό Γ.Ε.ΜΗ. Τα στοιχεία έρχονται από το επίσημο Γ.Ε.ΜΗ. OpenData.</p>
+  <section class="hero" id="hero">
+    <div class="ask">
+      <h1>Ψάξε μια ελληνική εταιρεία</h1>
+      <p class="lead">Με επωνυμία, ΑΦΜ ή αριθμό Γ.Ε.ΜΗ. Τα στοιχεία έρχονται από το επίσημο Γ.Ε.ΜΗ. OpenData.</p>
 
-  <form class="search" id="f">
-    <input id="q" name="q" placeholder="π.χ. ΞΥΛΕΜΠΟΡΙΑ ΘΡΑΚΗΣ ή 054414421000" autocomplete="off" required />
-    <button type="submit">Αναζήτηση</button>
-  </form>
+      <form class="search" id="f">
+        <input id="q" name="q" aria-label="Επωνυμία, ΑΦΜ ή αριθμός Γ.Ε.ΜΗ." placeholder="π.χ. ΞΥΛΕΜΠΟΡΙΑ ΘΡΑΚΗΣ" autocomplete="off" required />
+        <button type="submit">Αναζήτηση</button>
+      </form>
+    </div>
 
-  <p class="hint" id="status"></p>
+    {hasExample && (
+      <a class="sheet example" href={`${import.meta.env.BASE_URL}company?gemi=${example.ar_gemi}`}>
+        <div class="sheet-head">
+          <span class="name">ΒΙΟΜΗΧΑΝΙΑ ΓΑΛΑΚΤΟΣ ΝΙΚΖΑΣ ΑΝΩΝΥΜΗ ΕΤΑΙΡΕΙΑ</span>
+          <span class="year">Χρήση {example.fiscal_year}</span>
+        </div>
+        <Fragment set:html={statementTable(figures)} />
+      </a>
+    )}
+  </section>
+
+  <p class="status" id="status" role="status"></p>
   <div id="results"></div>
 
-  <h2>Τι είναι αυτό</h2>
-  <p>
-    Το Γ.Ε.ΜΗ. δημοσιεύει τα στοιχεία κάθε ελληνικής επιχείρησης ως ανοιχτά δεδομένα.
-    Το isologismoi τα δείχνει όπως είναι, δωρεάν, με αναφορά στην πηγή και στην ημερομηνία
-    που τα κατέβασε. Δεν κρύβει τίποτα πίσω από συνδρομή.
-  </p>
-  <p class="hint">
-    Το μητρώο επιτρέπει στον ιστότοπο 8 αιτήματα το λεπτό συνολικά. Μια εταιρεία που δεν
-    έχει ζητηθεί ποτέ πριν μπορεί να χρειαστεί μερικά δευτερόλεπτα την πρώτη φορά.
-  </p>
+  <section class="about">
+    <h2>Τι είναι αυτό</h2>
+    <div>
+      <p>
+        Το Γ.Ε.ΜΗ. δημοσιεύει τα στοιχεία κάθε ελληνικής επιχείρησης ως ανοιχτά δεδομένα.
+        Το isologismoi τα δείχνει όπως είναι, δωρεάν, με αναφορά στην πηγή και στην ημερομηνία
+        που τα κατέβασε. Δεν κρύβει τίποτα πίσω από συνδρομή.
+      </p>
+      <p class="hint">
+        Το μητρώο επιτρέπει στον ιστότοπο 8 αιτήματα το λεπτό συνολικά. Μια εταιρεία που δεν
+        έχει ζητηθεί ποτέ πριν μπορεί να χρειαστεί μερικά δευτερόλεπτα την πρώτη φορά.
+      </p>
+    </div>
+  </section>
 
   <script>
     import { search, formatDate } from "../lib/api";
+    import { esc } from "../lib/statement";
 
     const form = document.getElementById("f") as HTMLFormElement;
     const input = document.getElementById("q") as HTMLInputElement;
@@ -50,6 +75,7 @@ import Base from "../layouts/Base.astro";
         return;
       }
 
+      document.getElementById("hero")!.classList.add("searched");
       button.disabled = true;
       results.innerHTML = "";
       status.textContent = "Αναζήτηση…";
@@ -61,17 +87,19 @@ import Base from "../layouts/Base.astro";
           status.textContent = "Καμία εταιρεία δεν ταιριάζει.";
         } else {
           const list = res.data.searchResults;
+          const total = res.data.searchMetadata?.totalCount ?? list.length;
           status.textContent =
-            `${res.data.searchMetadata?.totalCount ?? list.length} αποτελέσματα · ` +
+            `${total > list.length ? `${list.length} από ${total}` : total} αποτελέσματα · ` +
             `στοιχεία της ${formatDate(res.meta.fetched_at)}`;
           results.innerHTML = list
             .map((c) => {
               const place = [c.city, c.prefecture?.descr].filter(Boolean).join(", ");
-              return `<a class="card result" href="${base}company?gemi=${encodeURIComponent(c.arGemi)}">
-                <div class="name">${escapeHtml(c.coNameEl ?? "")}</div>
-                <div class="meta">${escapeHtml(c.legalType?.descr ?? "")} ·
-                  ΓΕΜΗ ${escapeHtml(c.arGemi)} ·
-                  ${escapeHtml(c.status?.descr ?? "")}${place ? " · " + escapeHtml(place) : ""}</div>
+              const state = c.status?.descr ?? "";
+              return `<a class="result" href="${base}company?gemi=${encodeURIComponent(c.arGemi)}">
+                <span class="name">${esc(c.coNameEl)}</span>
+                <span class="state${state === "Ενεργή" ? "" : " inactive"}">${esc(state)}</span>
+                <span class="meta">${esc([c.legalType?.descr, place].filter(Boolean).join(" · "))}</span>
+                <span class="id">ΓΕΜΗ ${esc(c.arGemi)}</span>
               </a>`;
             })
             .join("");
@@ -82,10 +110,5 @@ import Base from "../layouts/Base.astro";
         button.disabled = false;
       }
     });
-
-    function escapeHtml(s: string) {
-      return s.replace(/[&<>"']/g, (c) =>
-        ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
-    }
   </script>
 </Base>

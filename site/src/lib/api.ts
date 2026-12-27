@@ -113,6 +113,15 @@ export function formatDate(ms?: number): string {
   return new Date(ms).toLocaleDateString("el-GR", { day: "2-digit", month: "long", year: "numeric" });
 }
 
+/** Registry dates arrive as YYYY-MM-DD, with no time zone. */
+export function formatDay(iso?: string): string {
+  const ms = Date.parse(iso ?? "");
+  if (!iso || Number.isNaN(ms)) return iso || "—";
+  return new Date(ms).toLocaleDateString("el-GR", {
+    day: "numeric", month: "short", year: "numeric", timeZone: "UTC",
+  });
+}
+
 export function formatMoney(v: number): string {
   return v.toLocaleString("el-GR", { style: "currency", currency: "EUR", maximumFractionDigits: 0 });
 }
