@@ -1,0 +1,109 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "007647101000",
+ "afm": "094399329",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 21397624.75,
+   "page": 7,
+   "bbox": [
+    340.15,
+    713.14,
+    404.62,
+    724.18
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 959872.47,
+   "page": 8,
+   "bbox": [
+    354.19,
+    220.94,
+    404.67,
+    231.98
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 824376.85,
+   "page": 8,
+   "bbox": [
+    347.23,
+    567.91,
+    397.44,
+    578.95
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 421345.49,
+   "page": 8,
+   "bbox": [
+    346.99,
+    661.78,
+    397.42,
+    672.82
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 121651.18,
+   "page": 8,
+   "bbox": [
+    346.99,
+    696.58,
+    397.42,
+    707.62
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": 92958.13,
+   "page": 8,
+   "bbox": [
+    352.63,
+    732.58,
+    397.47,
+    743.62
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 592890.87,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [],
+ "source_element_id": "6352512",
+ "source_registered": "2026-11-24"
+}

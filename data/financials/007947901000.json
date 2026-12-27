@@ -1,0 +1,111 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "007947901000",
+ "afm": "094399329",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 16641255.04,
+   "page": 13,
+   "bbox": [
+    370.15,
+    655.66,
+    434.66,
+    666.7
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": -2935443.29,
+   "page": 14,
+   "bbox": [
+    372.31,
+    223.46,
+    434.67,
+    234.5
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 2055315.2,
+   "page": 15,
+   "bbox": [
+    390.91,
+    201.02,
+    449.4,
+    212.06
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": -116183.99,
+   "page": 15,
+   "bbox": [
+    395.59,
+    300.89,
+    449.38,
+    311.93
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": -1084606.67,
+   "page": 15,
+   "bbox": [
+    387.07,
+    363.65,
+    449.37,
+    374.69
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": -1084606.67,
+   "page": 15,
+   "bbox": [
+    387.07,
+    399.65,
+    449.37,
+    410.69
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 1204783.53,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "turnover: no year header seen before this row"
+ ],
+ "source_element_id": "6345183",
+ "source_registered": "2026-11-18"
+}
