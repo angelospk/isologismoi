@@ -1,0 +1,75 @@
+{
+ "status": "partial",
+ "reason": null,
+ "ar_gemi": "121913101000",
+ "afm": "999505451",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "turnover": {
+   "value": 17326213.0,
+   "page": 2,
+   "bbox": [
+    433.33,
+    517.39,
+    455.39,
+    523.29
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": 6573556.0,
+   "page": 2,
+   "bbox": [
+    435.74,
+    540.53,
+    455.39,
+    546.42
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κέρδη προ φόρων",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": 75093530.0,
+   "page": 26,
+   "bbox": [
+    409.03,
+    206.27,
+    450.31,
+    215.27
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο Ιδίων Κεφαλαίων",
+   "source": "extracted"
+  },
+  "total_assets": {
+   "value": 96531965.0,
+   "page": 59,
+   "bbox": [
+    407.65,
+    367.54,
+    429.76,
+    373.43
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "ΣΥΝΟΛΟ ΕΝΕΡΓΗΤΙΚΟΥ",
+   "source": "extracted"
+  }
+ },
+ "missing": [
+  "net_profit"
+ ],
+ "notes": [
+  "ebitda: not derived, interest/depreciation not shown as expenses"
+ ],
+ "source_element_id": "6308428",
+ "source_registered": "2026-10-31"
+}

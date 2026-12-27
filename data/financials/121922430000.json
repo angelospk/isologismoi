@@ -1,0 +1,17 @@
+{
+ "status": "unparseable",
+ "reason": "no_recognised_line_items",
+ "figures": {},
+ "ar_gemi": "121922430000",
+ "afm": "800125671",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "notes": [
+  "total_liabilities: 1 amounts for 2 year columns",
+  "turnover: 1 amounts for 2 year columns",
+  "ebitda: not derived, missing pre_tax_profit,interest,depreciation"
+ ],
+ "source_element_id": "6141477",
+ "source_registered": "2026-08-12"
+}
