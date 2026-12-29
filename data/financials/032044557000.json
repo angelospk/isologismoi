@@ -1,0 +1,15 @@
+{
+ "status": "unparseable",
+ "reason": "no_text_layer",
+ "figures": {},
+ "ar_gemi": "032044557000",
+ "afm": null,
+ "fiscal_year": 2021,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "notes": [
+  "no year column header found in the document"
+ ],
+ "source_element_id": "2692409",
+ "source_registered": "2021-11-17"
+}
