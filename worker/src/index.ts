@@ -125,7 +125,9 @@ export default {
 
     const company = path.match(/^\/api\/company\/([^/]+)(?:\/(documents|financials|document))?(?:\/([^/]+))?$/);
     if (company) {
-      const arGemi = normalizeArGemi(decodeURIComponent(company[1]));
+      const decodedArGemi = decodePathSegment(company[1]);
+      if (decodedArGemi === null) return json({ error: "bad_ar_gemi" }, { status: 400 });
+      const arGemi = normalizeArGemi(decodedArGemi);
       if (!arGemi) return json({ error: "bad_ar_gemi" }, { status: 400 });
       const section = company[2];
 
@@ -138,6 +140,14 @@ export default {
     return json({ error: "not_found" }, { status: 404 });
   },
 } satisfies ExportedHandler<Env>;
+
+function decodePathSegment(value: string): string | null {
+  try {
+    return decodeURIComponent(value);
+  } catch {
+    return null;
+  }
+}
 
 async function financials(env: Env, arGemi: string): Promise<Response> {
   const rows = await env.DB

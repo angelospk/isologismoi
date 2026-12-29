@@ -29,6 +29,14 @@ describe("input validation", () => {
     expect((await attempts()).length).toBe(0);
   });
 
+  it("rejects malformed URL encoding instead of throwing", async () => {
+    await resetAttempts();
+    const res = await SELF.fetch("https://wayfinder.test/api/company/%E0%A4%A");
+    expect(res.status).toBe(400);
+    expect((await res.json() as any).error).toBe("bad_ar_gemi");
+    expect((await attempts()).length).toBe(0);
+  });
+
   it("rejects a search too short to be meaningful", async () => {
     await resetAttempts();
     const res = await SELF.fetch("https://wayfinder.test/api/search?q=ab");
