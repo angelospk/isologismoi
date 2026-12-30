@@ -1,5 +1,7 @@
 # isologismoi
 
+<a href="https://deepwiki.com/angelospk/isologismoi"><img src="https://deepwiki.com/badge.svg" alt="Ask DeepWiki"></a>
+
 Δημόσια στοιχεία ελληνικών επιχειρήσεων, δωρεάν.
 
 **Ιστότοπος:** https://angelospk.github.io/isologismoi/
