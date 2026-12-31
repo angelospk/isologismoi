@@ -1,0 +1,118 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "118486250000",
+ "afm": "065570289",
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 11741942.99,
+   "page": 8,
+   "bbox": [
+    358.58,
+    310.62,
+    399.21,
+    317.05
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο Ενεργητικού",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": -1608374.5,
+   "page": 8,
+   "bbox": [
+    358.09,
+    391.86,
+    399.26,
+    398.29
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Σύνολο καθαρής θέσης",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 1881820.55,
+   "page": 8,
+   "bbox": [
+    375.59,
+    638.8,
+    420.63,
+    646.59
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Κύκλος εργασιών (καθαρός)",
+   "source": "extracted"
+  },
+  "ebit": {
+   "value": 410190.36,
+   "page": 8,
+   "bbox": [
+    382.19,
+    710.76,
+    420.65,
+    718.55
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτελέσματα προ τόκων και φόρων",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": -269991.85,
+   "page": 8,
+   "bbox": [
+    377.4,
+    746.14,
+    420.71,
+    753.93
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα προ φόρων",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": -269991.85,
+   "page": 8,
+   "bbox": [
+    377.4,
+    758.73,
+    420.71,
+    766.52
+   ],
+   "page_width": 595.32,
+   "page_height": 841.92,
+   "label_matched": "Αποτέλεσμα περιόδου μετά από φόρους",
+   "source": "extracted"
+  },
+  "ebitda": {
+   "value": 1445693.34,
+   "source": "derived",
+   "derived_from": [
+    "pre_tax_profit",
+    "interest",
+    "depreciation"
+   ],
+   "formula": "pre_tax_profit - interest - depreciation"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "equity: no year header seen before this row",
+  "long_term_liabilities: no year header seen before this row",
+  "total_liabilities: no year header seen before this row",
+  "total_equity_and_liabilities: no year header seen before this row",
+  "long_term_liabilities: no year header seen before this row",
+  "short_term_liabilities: no year header seen before this row",
+  "turnover: no year header seen before this row",
+  "short_term_liabilities: 1 amounts for 2 year columns"
+ ],
+ "source_element_id": "6283254",
+ "source_registered": "2026-10-28"
+}
