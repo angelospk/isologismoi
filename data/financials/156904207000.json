@@ -1,0 +1,87 @@
+{
+ "status": "parsed",
+ "reason": null,
+ "ar_gemi": "156904207000",
+ "afm": null,
+ "fiscal_year": 2025,
+ "unit_multiplier": 1,
+ "currency": "EUR",
+ "figures": {
+  "total_assets": {
+   "value": 6378.54,
+   "page": 2,
+   "bbox": [
+    438.35,
+    243.85,
+    485.39,
+    255.85
+   ],
+   "page_width": 841.92,
+   "page_height": 595.32,
+   "label_matched": "ΣΥΝΟΛΟ ΕΝΕΡΓΗΤΙΚΟΥ",
+   "source": "extracted"
+  },
+  "equity": {
+   "value": -6509.85,
+   "page": 2,
+   "bbox": [
+    434.39,
+    274.33,
+    485.26,
+    286.33
+   ],
+   "page_width": 841.92,
+   "page_height": 595.32,
+   "label_matched": "ΚΕΦΑΛΑΙΑ ΚΑΙ ΑΠΟΘΕΜΑΤΙΚΑ",
+   "source": "extracted"
+  },
+  "turnover": {
+   "value": 0.0,
+   "page": 3,
+   "bbox": [
+    495.99,
+    138.74,
+    516.01,
+    149.06
+   ],
+   "page_width": 841.92,
+   "page_height": 595.32,
+   "label_matched": "ΚΥΚΛΟΣ ΕΡΓΑΣΙΩΝ (ΚΑΘΑΡΟΣ)",
+   "source": "extracted"
+  },
+  "pre_tax_profit": {
+   "value": -750.0,
+   "page": 3,
+   "bbox": [
+    480.92,
+    256.46,
+    516.05,
+    266.78
+   ],
+   "page_width": 841.92,
+   "page_height": 595.32,
+   "label_matched": "ΑΠΟΤΕΛΕΣΜΑ ΠΡΟ ΦΟΡΩΝ",
+   "source": "extracted"
+  },
+  "net_profit": {
+   "value": -1550.0,
+   "page": 3,
+   "bbox": [
+    472.35,
+    282.62,
+    516.1,
+    292.94
+   ],
+   "page_width": 841.92,
+   "page_height": 595.32,
+   "label_matched": "ΑΠΟΤΕΛΕΣΜΑΤΑ ΠΕΡΙΟΔΟΥ ΜΕΤΑ ΑΠΟ ΦΟΡΟΥΣ",
+   "source": "extracted"
+  }
+ },
+ "missing": [],
+ "notes": [
+  "ebitda: not derived, missing depreciation"
+ ],
+ "source_element_id": "6237771",
+ "source_registered": "2026-10-09"
+}
